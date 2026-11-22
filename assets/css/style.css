@@ -452,3 +452,5 @@ h3 { font-size: 21px; line-height: 1.25; font-weight: 800; margin-bottom: 8px; }
 details.more { margin-top: 16px; border-top: 3px solid var(--line); padding-top: 12px; }
 details.more summary { cursor: pointer; font-weight: 800; }
 details.more ol { margin: 12px 0 0; }
+details.more.chem { border-top-style: dashed; }
+details.more.chem summary { color: var(--accent); }

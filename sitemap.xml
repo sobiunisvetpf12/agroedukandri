@@ -37,12 +37,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://USERNAME.github.io/agroedukandri/en/sensor-care.html"/>
   </url>
   <url>
-    <loc>https://USERNAME.github.io/agroedukandri/perawatan-filter.html</loc>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://USERNAME.github.io/agroedukandri/perawatan-filter.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://USERNAME.github.io/agroedukandri/en/filter-care.html"/>
-  </url>
-  <url>
     <loc>https://USERNAME.github.io/agroedukandri/en/index.html</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="id" href="https://USERNAME.github.io/agroedukandri/index.html"/>
@@ -77,11 +71,5 @@
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="id" href="https://USERNAME.github.io/agroedukandri/perawatan-sensor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://USERNAME.github.io/agroedukandri/en/sensor-care.html"/>
-  </url>
-  <url>
-    <loc>https://USERNAME.github.io/agroedukandri/en/filter-care.html</loc>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://USERNAME.github.io/agroedukandri/perawatan-filter.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://USERNAME.github.io/agroedukandri/en/filter-care.html"/>
   </url>
 </urlset>

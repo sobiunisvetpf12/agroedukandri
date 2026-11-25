@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><style>.o{stroke:#090C02;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}.t{font:700 22px Arial,Helvetica,sans-serif;fill:#090C02;text-anchor:middle}</style><rect width="400" height="300" fill="#BBC5AA"/>
+<g class="o"><rect x="0" y="222" width="400" height="90" fill="#E6EED6"/><path d="M0 236q25-12 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="none"/>
+<path d="M70 150V84" fill="none" stroke-width="8"/><path d="M330 150V84" fill="none" stroke-width="8"/>
+<rect x="46" y="38" width="308" height="130" rx="10" fill="#DDE2C6"/>
+<circle cx="102" cy="92" r="30" fill="#E6EED6"/><circle cx="170" cy="92" r="30" fill="#E6EED6"/><circle cx="238" cy="92" r="30" fill="#E6EED6"/><circle cx="306" cy="92" r="30" fill="#E6EED6"/>
+<path d="M102 92l14-14M170 92l-8-18M238 92l16 6M306 92l-10-16" fill="none" stroke="#A72608" stroke-width="5"/>
+<path d="M92 168V222M156 168V222M244 168V222M308 168V222" fill="none" stroke-width="5"/>
+<rect x="84" y="222" width="16" height="30" rx="4" fill="#A72608"/><rect x="148" y="222" width="16" height="30" rx="4" fill="#090C02"/><rect x="236" y="222" width="16" height="30" rx="4" fill="#DDE2C6"/><rect x="300" y="222" width="16" height="30" rx="4" fill="#BBC5AA"/></g>
+<text class="t" x="102" y="146">pH</text><text class="t" x="170" y="146">°C</text><text class="t" x="238" y="146">NTU</text><text class="t" x="306" y="146">ppm</text></svg>

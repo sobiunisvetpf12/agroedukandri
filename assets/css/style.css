@@ -524,3 +524,14 @@ details.more.chem summary { color: var(--accent); }
 @media print { .fd > li:after { display: none; } }
 .tbl.few { min-width: 0; }
 .tbl.few th, .tbl.few td { padding: 10px 11px; }
+
+/* ============================================================
+   DENAH RT 9 RW 4
+   ============================================================ */
+.denah { margin: 0; }
+.denah img { display: block; width: 100%; height: auto; border: 3px solid var(--line); background: #F4F4F4; }
+.denah figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
+.legend { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px 20px; }
+.legend li { display: flex; align-items: center; }
+.legend i { flex: none; display: block; width: 24px; height: 24px; margin-right: 12px; border: 3px solid var(--line); }
+.legend i.dot { border-radius: 50%; }
